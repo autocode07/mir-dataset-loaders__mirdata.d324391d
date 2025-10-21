@@ -213,6 +213,7 @@ def _reload_metadata(data_home):
 
 
 def cite():
+    """TODO: Implement this function"""
     cite_data = """
 ===========  MLA ===========
 Smith, Jordan Bennett Louis, et al.,
