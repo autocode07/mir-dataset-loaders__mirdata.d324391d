@@ -139,14 +139,6 @@ def _load_chords(chords_path):
         return None
 
     start_times, end_times, chords = [], [], []
-    with open(chords_path, 'r') as f:
-        dialect = csv.Sniffer().sniff(f.read(1024))
-        f.seek(0)
-        reader = csv.reader(f, dialect)
-        for line in reader:
-            start_times.append(float(line[0]))
-            end_times.append(float(line[1]))
-            chords.append(line[2])
 
     chord_data = utils.ChordData(
         np.array(start_times), np.array(end_times), np.array(chords)
