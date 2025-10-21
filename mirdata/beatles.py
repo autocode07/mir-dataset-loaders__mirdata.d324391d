@@ -198,7 +198,7 @@ def _fix_newpoint(beat_positions):
         for i in idxs:
             if i < len(beat_positions) - 1:
                 if not beat_positions[i + 1] == 'New Point':
-                    beat_positions[i] = str(np.mod(int(beat_positions[i + 1]) - 1, 4))
+                    beat_positions[i] = str(np.mod(int(beat_positions[i + 1]) + 1, 4))
             if i == len(beat_positions) - 1:
                 if not beat_positions[i - 1] == 'New Point':
                     beat_positions[i] = str(np.mod(int(beat_positions[i - 1]) + 1, 4))
